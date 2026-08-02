@@ -1,0 +1,18 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.Python
+.DS_Store
+
+# Generated images
+outputs/*
+!outputs/.gitkeep
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Editor / OS
+.idea/
+.vscode/
